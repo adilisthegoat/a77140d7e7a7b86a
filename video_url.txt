@@ -1,0 +1,5 @@
+Player URL:
+https://adilisthegoat.github.io/player/?list=https://raw.githubusercontent.com/adilisthegoat/a77140d7e7a7b86a/refs/heads/master/github_master.m3u8
+
+Direct Playlist URL:
+https://raw.githubusercontent.com/adilisthegoat/a77140d7e7a7b86a/refs/heads/master/github_master.m3u8
